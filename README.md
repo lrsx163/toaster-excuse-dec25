@@ -10,7 +10,8 @@ line (150 characters, inside the 1–160 character gate) to
 `/output/entry.txt`: the toaster was not burning today's sourdough at
 all, it was cremating the raisin slice its owner wedged inside it
 yesterday and forgot, and today's toast merely got caught attending
-the funeral.
+the funeral. No title and no surrounding quotation marks are written;
+the file holds the excuse alone, exactly as the judge reads it.
 
 ## Run it
 
